@@ -1,7 +1,7 @@
 # What this does:
 If the user edited the config file while the plugin is running, you'll have to refresh the config to get the new data
 
-# How?:
+# How?
 call the reloadConfig(fileName) & saveConfig(fileName)
 example:
 ```java
