@@ -20,3 +20,5 @@ MainClass.getMainClass().saveDefaultConfig("config.yml")
 //don't worry about overriding the user edited file, saveDefaultConfig will only work if the file doesn't exist
 //just call it with reload and call reload on start
 ```
+
+for more info about reload check [reloading config](https://github.com/Anthropoworphous/ConfigManager/wiki/Reloading-config#how)
