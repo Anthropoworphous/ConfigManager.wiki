@@ -16,6 +16,7 @@ public void onEnable() {
 
 //anywhere else
 //rename "config.yml" to the fileName you want
+getConfig("config.yml").options().copyDefaults(true); //I have no clue where options effect the saving operation but it does somehow
 MainClass.getMainClass().saveDefaultConfig("config.yml")
 //don't worry about overriding the user edited file, saveDefaultConfig will only work if the file doesn't exist
 //just call it with reload and call reload on start
