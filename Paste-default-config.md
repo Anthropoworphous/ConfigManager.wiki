@@ -4,5 +4,19 @@ You have to create the config file if there isn't one already so the user can ed
 # How?
 ez, example:
 ```java
+//In your main class that extents MultiConfigJavaPlugin
+//rename MainClass to your actual class
+private static MainClass mainClass;
+public static MainClass getMainClass() { return mainClass; }
 
+@Override
+public void onEnable() {
+    mainClass = this;
+}
+
+//anywhere else
+//rename "config.yml" to the fileName you want
+MainClass.getMainClass().saveDefaultConfig("config.yml")
+//don't worry about overriding the user edited file, saveDefaultConfig will only work if the file doesn't exist
+//just call it with reload and call reload on start
 ```
